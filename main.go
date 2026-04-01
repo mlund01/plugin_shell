@@ -1,6 +1,7 @@
 package main
 
 import (
+	"context"
 	"encoding/json"
 	"fmt"
 	"strconv"
@@ -116,7 +117,7 @@ type execParams struct {
 	Timeout int    `json:"timeout"`
 }
 
-func (p *ShellPlugin) Call(toolName string, payload string) (string, error) {
+func (p *ShellPlugin) Call(ctx context.Context, toolName string, payload string) (string, error) {
 	if toolName != "exec" {
 		return "", fmt.Errorf("unknown tool: %s", toolName)
 	}

@@ -23,3 +23,5 @@ require (
 	google.golang.org/grpc v1.70.0 // indirect
 	google.golang.org/protobuf v1.36.4 // indirect
 )
+
+replace github.com/mlund01/squadron-sdk => ../squadron-sdk
